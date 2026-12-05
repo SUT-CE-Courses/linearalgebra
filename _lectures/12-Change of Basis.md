@@ -7,5 +7,5 @@ thumbnail: /static_files/presentations/lec12.jpg
 links: 
     - url: /static_files/presentations/12-Change of Basis.pdf
       name: slides
-hide_from_announcments: false
+hide_from_announcments: true
 ---

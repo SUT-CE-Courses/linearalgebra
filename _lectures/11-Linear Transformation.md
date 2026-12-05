@@ -7,5 +7,5 @@ thumbnail: /static_files/presentations/lec11.jpg
 links: 
     - url: /static_files/presentations/11-Linear Transformation.pdf
       name: slides
-hide_from_announcments: false
+hide_from_announcments: true
 ---
