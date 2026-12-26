@@ -1,11 +1,12 @@
-
-    {% if include.lecture.links %}
-    {% for link in include.lecture.links %}
-    [<a title="Download {{ link.name }}" href="
-    {% if link.url contains '://' %}
-      {{ link.url }} 
-    {% else %}
-      {{ link.url | prepend: site.baseurl }} 
-    {% endif %}">{{ link.name }}</a>]
-    {% endfor %}
-    {% endif %}
+{%- if include.lecture.links -%}
+{%- for link in include.lecture.links -%}
+{%- assign is_external = false -%}
+{%- if link.url contains '://' -%}
+{%- assign is_external = true -%}
+{%- assign href = link.url | strip -%}
+{%- else -%}
+{%- assign href = link.url | strip | prepend: site.baseurl -%}
+{%- endif -%}
+[<a title="{% if is_external %}Open {{ link.name }}{% else %}Download {{ link.name }}{% endif %}" href="{{ href }}"{% if is_external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ link.name }}</a>]{% unless forloop.last %} {% endunless %}
+{% endfor -%}
+{%- endif -%}

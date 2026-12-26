@@ -7,6 +7,8 @@ thumbnail: /static_files/presentations/lec5.jpg
 links: 
     - url: /static_files/presentations/5-Linear Independence.pdf
       name: slides
+    - url: https://my.files.ir/drive/s/OGSsNdGjD57A6j5QvIXRy347eSstF8
+      name: "video (0:00–67:15)"
 hide_from_announcments: true
 
 ---

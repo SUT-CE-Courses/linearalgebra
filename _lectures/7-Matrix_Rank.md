@@ -7,6 +7,8 @@ thumbnail: /static_files/presentations/lec7.jpg
 links: 
     - url: /static_files/presentations/7-Matrix Rank.pdf
       name: slides
+    - url: https://my.files.ir/drive/s/XJb7VwIuo6E9M482xIWOUTcyIbTAet
+      name: "video (56:00–79:00)"
 hide_from_announcments: true
 
 ---
