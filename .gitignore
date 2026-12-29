@@ -5,3 +5,6 @@ _site
 # Antigravity agent configuration and local skills
 .agents/
 AGENTS.md
+
+# Local offline lecture videos (not committed to git)
+videos/
